@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+myenv/
+
+# Database & Indices (Keep your local DB out of the PR)
+data/inventory.db
+data/faiss_index/
+
+# OS junk
+.DS_Store
